@@ -29,11 +29,11 @@
 <td valign="top" width="33%">
 
 ### 我的博客
+- [AI 时代，组织该怎么变？三家大厂刚给出三个答案](https://zxs.io/article/2241)
 - [AI 时代，中台软件的大败退](https://zxs.io/article/2239)
 - [程序员会消失吗？](https://zxs.io/article/2236)
 - [AI 提效了，为什么大部分公司没额外赚到钱](https://zxs.io/article/2233)
 - [我对 AI 写作的看法，以及我是怎么用的](https://zxs.io/article/2230)
-- [超级个体为什么还需要团队？](https://zxs.io/article/2223)
 
 [查看更多](https://zxs.io/)
 
