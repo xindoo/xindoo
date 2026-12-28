@@ -29,11 +29,11 @@
 <td valign="top" width="33%">
 
 ### 我的博客
+- [人类的价值，正从定义走向验证](https://zxs.io/article/2248)
 - [软件研发，从确定走向概率](https://zxs.io/article/2244)
 - [AI 时代，组织该怎么变？三家大厂刚给出三个答案](https://zxs.io/article/2241)
 - [AI 时代，中台软件的大败退](https://zxs.io/article/2239)
 - [程序员会消失吗？](https://zxs.io/article/2236)
-- [AI 提效了，为什么大部分公司没额外赚到钱](https://zxs.io/article/2233)
 
 [查看更多](https://zxs.io/)
 
